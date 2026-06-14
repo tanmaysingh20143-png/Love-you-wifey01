@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Love Story ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:black;
+overflow:hidden;
+color:white;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+#lockScreen{
+position:absolute;
+width:100%;
+height:100%;
+background:black;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+z-index:100;
+}
+
+#lockScreen h1{
+color:#ff4d88;
+margin-bottom:20px;
+text-shadow:0 0 20px #ff4d88;
+}
+
+input{
+padding:15px;
+border:none;
+outline:none;
+border-radius:30px;
+width:220px;
+text-align:center;
+font-size:18px;
+}
+
+button{
+margin-top:20px;
+padding:12px 25px;
+border:none;
+border-radius:30px;
+background:#ff4d88;
+color:white;
+font-size:18px;
+cursor:pointer;
+}
+
+#main{
+display:none;
+text-align:center;
+padding:30px;
+}
+
+h2{
+font-size:40px;
+color:#ff4d88;
+text-shadow:0 0 15px #ff4d88;
+}
+
+p{
+margin-top:20px;
+font-size:20px;
+line-height:1.8;
+opacity:.9;
+}
+
+.fade{
+animation:fade 2s ease;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+</style>
+</head>
+
+<body>
+
+<div id="lockScreen">
+<h1>🔐 Enter Password ❤️</h1>
+
+<input type="password" id="pass" placeholder="Her Birthday">
+
+<button onclick="unlock()">Unlock ❤️</button>
+
+</div>
+
+<div id="main">
+
+<h2 class="fade">🎬 Our Story Begins ❤️</h2>
+
+<p class="fade">
+13 Aug • 5:16 PM ❤️<br><br>
+
+I never knew that one moment...<br>
+
+would change my entire life forever.
+</p>
+
+</div>
+
+<script>
+
+function unlock(){
+
+let p=document.getElementById("pass").value;
+
+if(p==="2929"){
+
+document.getElementById("lockScreen").style.display="none";
+
+document.getElementById("main").style.display="block";
+
+}else{
+
+alert("Wrong Password ❤️");
+
+}
+
+}
+
+</script>
+
+</body>
+</html>body{
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.8)),
+url("YOUR_IMAGE.jpg");
+background-size:cover;
+background-position:center;
+}
+
+.heart{
+position:absolute;
+width:15px;
+height:15px;
+background:#ff4d88;
+transform:rotate(45deg);
+animation:fall linear infinite;
+opacity:.6;
+}
+
+.heart::before,
+.heart::after{
+content:"";
+position:absolute;
+width:15px;
+height:15px;
+background:#ff4d88;
+border-radius:50%;
+}
+
+.heart::before{
+left:-8px;
+}
+
+.heart::after{
+top:-8px;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-100px) rotate(45deg);
+}
+100%{
+transform:translateY(110vh) rotate(45deg);
+}
+} <p class="fade">
+
+❤️ Slowly...
+
+Without even realizing it...
+
+You became my peace.
+
+My comfort.
+
+My home.
+
+And my favorite person.
+
+💖
+
+</p> // Falling hearts
+
+setInterval(()=>{
+
+let h=document.createElement("div");
+
+h.classList.add("heart");
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.animationDuration=
+(3+Math.random()*4)+"s";
+
+document.body.appendChild(h);
+
+setTimeout(()=>{
+h.remove();
+},8000);
+
+},300);
+
+
+// Heartbeat effect
+
+function heartbeat(){
+
+document.body.animate([
+{transform:"scale(1)"},
+{transform:"scale(1.01)"},
+{transform:"scale(1)"}
+],{
+duration:1000
+});
+
+}
+
+setInterval(heartbeat,1000);<div id="scene2" style="display:none;">
+
+<h2 class="fade">💔 30 Nov • 6:14 PM</h2>
+
+<p class="fade">
+
+That moment changed everything...
+
+And for the first time...
+
+I realized...
+
+How deeply I had fallen for you. ❤️
+
+<br><br>
+
+Distance hurts.
+
+Silence hurts.
+
+Misunderstandings hurt.
+
+But losing you...
+
+That scares me the most.
+
+🥺❤️
+
+</p>
+
+</div>
+
+
+<div id="scene3" style="display:none;">
+
+<h2 class="fade">😢 A Question I Ask Myself...</h2>
+
+<p class="fade">
+
+Did I love you enough?
+
+Did I make you feel special enough?
+
+Did I say "I Love You"
+
+as much as I should have?
+
+<br><br>
+
+If I ever failed...
+
+If I ever hurt you...
+
+If I ever made you cry...
+
+I'm sorry...
+
+💔
+
+</p>
+
+</div> setTimeout(()=>{
+
+document.getElementById("main").style.display="none";
+
+document.getElementById("scene2").style.display="block";
+
+},10000);
+
+
+setTimeout(()=>{
+
+document.getElementById("scene2").style.display="none";
+
+document.getElementById("scene3").style.display="block";
+
+},20000);<p>
+
+I know I am not perfect.
+
+I know I make mistakes.
+
+But one thing has never changed...
+
+My love for you.
+
+❤️
+
+Thank you for every smile.
+
+Thank you for every memory.
+
+Thank you for staying.
+
+🥺💖
+
+</p> <div id="scene4" style="display:none;">
+
+<h2 class="fade">💌 A Letter From My Heart</h2>
+
+<p class="fade">
+
+Dear Love,
+
+I know I am not perfect.
+
+I know I overthink.
+
+I know I make mistakes.
+
+Sometimes I say things I don't mean.
+
+Sometimes I hurt the person I love the most.
+
+And for that...
+
+I'm truly sorry.
+
+🥺❤️
+
+<br><br>
+
+But one thing has never changed...
+
+No matter how many fights we have.
+
+No matter how many misunderstandings come between us.
+
+No matter how difficult life becomes...
+
+My heart still chooses you.
+
+Again.
+
+And again.
+
+And again.
+
+❤️
+
+Because you are not just someone I love...
+
+You are my peace.
+
+You are my happiness.
+
+You are my home.
+
+And you are the most beautiful thing that ever happened to me.
+
+💖
+
+</p>
+
+</div>
+
+
+<div id="scene5" style="display:none;">
+
+<h2 class="fade">❤️ Why You Are Important To Me</h2>
+
+<p class="fade">
+
+Because you make my world beautiful.
+
+Because you stayed.
+
+Because you understand me.
+
+Because your smile heals me.
+
+Because your voice comforts me.
+
+Because your happiness matters to me.
+
+Because you are my safe place.
+
+Because you are my best memory.
+
+Because you are my dream.
+
+Because you are my future.
+
+Because you are my forever.
+
+Because...
+
+You are my heartbeat.
+
+💓❤️
+
+</p>
+
+</div> setTimeout(()=>{
+
+document.getElementById("scene3").style.display="none";
+
+document.getElementById("scene4").style.display="block";
+
+},30000);
+
+
+setTimeout(()=>{
+
+document.getElementById("scene4").style.display="none";
+
+document.getElementById("scene5").style.display="block";
+
+},45000);<br><br>
+
+If I had a thousand lives...
+
+I would still choose you.
+
+❤️
+
+If I had a thousand hearts...
+
+Every single one would belong to you.
+
+💖
+
+And even after every fight...
+
+My heart still whispers...
+
+"I Love You."
+
+🥺❤️ <div id="scene6" style="display:none;">
+
+<h2 class="fade">💖 50 Reasons Why I Love You</h2>
+
+<p class="fade">
+
+1. Because you make me smile ❤️<br>
+2. Because you understand me 🥺<br>
+3. Because you stayed 💖<br>
+4. Because your voice calms me 🌸<br>
+5. Because your happiness matters to me ❤️<br>
+6. Because your smile is beautiful 😊<br>
+7. Because you are my comfort ❤️<br>
+8. Because you are my peace 💖<br>
+9. Because you support me 🌷<br>
+10. Because you are my best memory ❤️<br>
+
+11. Because you are my favorite person 🥺<br>
+12. Because you make life beautiful ❤️<br>
+13. Because you understand my silence 💖<br>
+14. Because you make me feel special ❤️<br>
+15. Because your laugh makes me happy 😊<br>
+
+16. Because you are my strength ❤️<br>
+17. Because you are my safe place 🥺<br>
+18. Because you make my bad days better 💖<br>
+19. Because your love heals me ❤️<br>
+20. Because you are my dream 🌙<br>
+
+21. Because you are my world ❤️<br>
+22. Because you are my happiness 💖<br>
+23. Because you are my sunshine ☀️<br>
+24. Because you are my blessing ❤️<br>
+25. Because you are my heartbeat 💓<br>
+
+26. Because you make everything better ❤️<br>
+27. Because I trust you 🥺<br>
+28. Because you inspire me 🌸<br>
+29. Because your love feels like home ❤️<br>
+30. Because you are irreplaceable 💖<br>
+
+31. Because you are my forever ❤️<br>
+32. Because you are my soulmate 💓<br>
+33. Because I love your eyes ❤️<br>
+34. Because I love your smile 😊<br>
+35. Because I love your heart 💖<br>
+
+36. Because you complete me ❤️<br>
+37. Because you make me stronger 💓<br>
+38. Because you understand my fears 🥺<br>
+39. Because you believe in me ❤️<br>
+40. Because you make me feel alive 💖<br>
+
+41. Because you are my future ❤️<br>
+42. Because I can be myself with you 💓<br>
+43. Because you are my forever choice ❤️<br>
+44. Because your presence means everything 🥺<br>
+45. Because you are my greatest gift 💖<br>
+
+46. Because losing you scares me 💔<br>
+47. Because I never want to hurt you 🥺<br>
+48. Because I still choose you ❤️<br>
+49. Because I always will ❤️<br>
+50. Because I Love You Forever 💖
+
+</p>
+<div id="scene7" style="display:none;">
+
+<h2 class="fade">💔 My Biggest Fear</h2>
+
+<p class="fade">
+
+Distance doesn't scare me.
+
+Silence doesn't scare me.
+
+Time doesn't scare me.
+
+But losing you...
+
+That scares me the most.
+
+🥺❤️
+
+Because I don't just love you...
+
+I love the life I see with you.
+
+I love the memories we made.
+
+And I love the future I dream with you.
+
+💖
+
+</p>
+
+</div>
+</div>  setTimeout(()=>{
+
+document.getElementById("scene5").style.display="none";
+
+document.getElementById("scene6").style.display="block";
+
+},60000);
+
+
+setTimeout(()=>{
+
+document.getElementById("scene6").style.display="none";
+
+document.getElementById("scene7").style.display="block";
+
+},85000); <div id="scene8" style="display:none;">
+
+<h2 class="fade">💔 I'm Sorry...</h2>
+
+<p class="fade">
+
+I know I am not perfect.
+
+I know I make mistakes.
+
+I know I overthink.
+
+And sometimes...
+
+I hurt the person I love the most.
+
+🥺
+
+For every tear...
+
+For every misunderstanding...
+
+For every time I failed to understand you...
+
+I'm truly sorry.
+
+💔
+
+</p>
+
+</div>
+
+
+<div id="scene9" style="display:none;">
+
+<h2 class="fade">❤️ One Thing Never Changed</h2>
+
+<p class="fade">
+
+No matter how many fights.
+
+No matter how many bad days.
+
+No matter how much life changes.
+
+One thing has always remained the same...
+
+My love for you.
+
+❤️
+
+And it always will.
+
+🥺💖
+
+</p>
+
+</div>
+
+
+<div id="scene10" style="display:none;">
+
+<h2 class="fade">💍 I Will Always Choose You</h2>
+
+<p class="fade">
+
+If I had another life...
+
+I would still find you.
+
+And I would still fall in love with you.
+
+❤️
+
+Again.
+
+And again.
+
+And again.
+
+Forever.
+
+💖
+
+</p>
+
+</div>
+
+
+<div id="ending" style="display:none;">
+
+<h1 class="fade">❤️ I LOVE YOU FOREVER ❤️</h1>
+
+<p class="fade">
+
+13 Aug • 5:16 PM ❤️
+
+The day my world changed.
+
+<br><br>
+
+30 Nov • 6:14 PM 💖
+
+The day I realized how much I needed you.
+
+<br><br>
+
+Maybe we won't remember every conversation.
+
+Maybe we won't remember every day.
+
+But I hope...
+
+Whenever you think of me...
+
+You remember one thing...
+
+🥺❤️
+
+I loved you with all my heart.
+
+And I always will.
+
+❤️
+
+</p>
+
+</div> setTimeout(()=>{
+
+document.getElementById("scene7").style.display="none";
+
+document.getElementById("scene8").style.display="block";
+
+},100000);
+
+
+setTimeout(()=>{
+
+document.getElementById("scene8").style.display="none";
+
+document.getElementById("scene9").style.display="block";
+
+},115000);
+
+
+setTimeout(()=>{
+
+document.getElementById("scene9").style.display="none";
+
+document.getElementById("scene10").style.display="block";
+
+},130000);
+
+
+setTimeout(()=>{
+
+document.getElementById("scene10").style.display="none";
+
+document.getElementById("ending").style.display="block";
+
+},145000); <br><br>
+
+━━━━━━━━━━━━━━
+
+Made With Love ❤️
+
+Forever Yours 💖
+
+━━━━━━━━━━━━━━
